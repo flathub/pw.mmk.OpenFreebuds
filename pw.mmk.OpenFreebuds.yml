@@ -52,11 +52,11 @@ modules:
       - rm -rf /app/bin/just justfile dist
     sources:
       - type: file
-        url: https://raw.githubusercontent.com/melianmiko/OpenFreebuds/refs/tags/v0.18.1/scripts/base.just
+        url: https://raw.githubusercontent.com/melianmiko/OpenFreebuds/refs/tags/v0.19.0/scripts/base.just
         sha256: 1e6f4740fb24ee1b9b33754a3e3520b055a66386164562b74ed9de147deed44c
         dest-filename: justfile
       - type: file
-        url: https://github.com/melianmiko/OpenFreebuds/releases/download/v0.18.1/openfreebuds-0.18.1-py3-none-any.whl
-        sha256: 87fafa2173cac00ec12c21c8a8c8d31ad7999df9d7ae0f94901866e1f4ea07c3
+        url: https://github.com/melianmiko/OpenFreebuds/releases/download/v0.19.0/openfreebuds-0.19.0-py3-none-any.whl
+        sha256: 3d515f7b55666e0ac8479bd8c37cd6013406fb4b8b4c8a45b11dd48a23c71569
         dest: ./dist
 
